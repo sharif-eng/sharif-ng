@@ -57,7 +57,7 @@ The router interface acts as the default gateway for the three hosts.
 - ICMP / ping
 - Basic network troubleshooting
 
-## Implementation Steps
+## Implementation
 
 ### 1. Build the Physical Topology
 
@@ -154,9 +154,9 @@ The network uses a /24 IPv4 subnet:
 
 The design keeps all hosts within the same broadcast domain and uses the router interface as the default gateway.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
