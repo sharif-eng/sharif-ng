@@ -73,7 +73,7 @@ A shared resource structure named `SharifLabs-IAM-Resources` was also used withi
 - VirtualBox
 - Windows security auditing
 
-## Implementation Steps
+## Implementation
 
 ### 1. Establish the Active Directory Domain
 
@@ -178,9 +178,9 @@ This makes the security model easier to reason about and maintain.
 
 The project emphasizes centralized administration and role-oriented access control.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
