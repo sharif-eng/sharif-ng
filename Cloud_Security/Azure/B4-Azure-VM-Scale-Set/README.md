@@ -9,19 +9,19 @@
 
 ## Introduction
 
-Configure a Virtual Machine Scale Set that maintains identical VM instances and supports automatic scaling with demand.
+I configured a Virtual Machine Scale Set to manage consistent VM instances and support scaling in response to demand.
 
-This project is being rebuilt from the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable practical laboratory portfolio. The source portfolio records the assigned activity as completed. The GitHub version is structured so the lab can be repeated independently and documented with fresh screenshots.
+I completed the original practical activity as part of the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable laboratory portfolio. This README records the activity, the Azure service concepts involved, and the evidence associated with the work. The GitHub record is being refined to make the implementation and learning clear and reproducible.
 
 ## Objectives
 
-- Rebuild the activity in Azure using a controlled practical environment.
-- Understand the purpose of the Azure service or control rather than only following portal steps.
-- Apply the relevant cloud security, governance, networking, identity, compute, monitoring, resilience, or cost-management concepts.
-- Verify the resulting configuration.
-- Capture screenshots that demonstrate the implementation.
-- Document challenges and lessons learned.
-- Connect the activity to practical Cloud Security Engineering.
+- I completed the activity in the controlled Skillable practical environment.
+- I examined the purpose of the Azure service or control and its operational role.
+- I applied the cloud security, governance, networking, identity, compute, monitoring, resilience, or cost-management concepts covered by the exercise.
+- I checked the resulting configuration.
+- I captured screenshots to document the implementation.
+- I recorded the relevant challenges and lessons learned.
+- I related the activity to practical Cloud Security Engineering.
 
 ## Environment / Architecture
 
@@ -40,35 +40,35 @@ Environment-specific secrets, credentials, tokens, subscription identifiers, and
 - Microsoft Learn / Skillable lab environment
 - Azure CLI or Cloud Shell where applicable
 
-## Implementation Steps
+## Implementation
 
-### 1. Define the Lab Objective
+### 1. Established the Lab Objective
 
-Establish the Azure service, security or management objective and identify the evidence needed to prove the result.
+I established the Azure service and its security or management objective, then identified the evidence relevant to the activity.
 
 ![Define the Lab Objective evidence](./assets/01-vmss.png)
 
-### 2. Configure the Azure Resource
+### 2. Configured the Azure Resource
 
-Create or open the required Azure resource and configure the core settings required for the activity.
+I created or opened the required Azure resource and configured the core settings for the activity.
 
 ![Configure the Azure Resource evidence](./assets/02-vmss-configuration.png)
 
-### 3. Apply the Control or Configuration
+### 3. Applied the Control or Configuration
 
-Configure the relevant access, network, data, monitoring, availability, automation, or governance control.
+I applied the relevant access, network, data, monitoring, availability, automation, or governance settings covered by the lab.
 
 ![Apply the Control or Configuration evidence](./assets/03-instance-count.png)
 
-### 4. Verify the Result
+### 4. Verified the Result
 
-Test or inspect the configuration and capture evidence that demonstrates the expected result.
+I tested or inspected the configuration and reviewed the evidence showing the observed result.
 
 ![Verify the Result evidence](./assets/04-scaling-settings.png)
 
-### 5. Review the Final State
+### 5. Reviewed the Final State
 
-Review the completed resource as part of the wider Azure environment and record the important technical decisions.
+I reviewed the resulting resource in the context of the wider Azure environment and recorded the relevant technical considerations.
 
 ![Review the Final State evidence](./assets/04-scaling-settings.png)
 
@@ -82,11 +82,11 @@ Review the completed resource as part of the wider Azure environment and record 
 | Practical capability | VMSS, scalability, identical instances, high availability |
 | Evidence | Azure configuration and verification screenshots |
 
-Document what was configured, why it was configured, what scope it affected, and how the result was verified.
+The technical record identifies what I configured, why I configured it, the scope affected, and how I reviewed the result.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Fresh screenshots will be uploaded to the `assets/` directory after the lab is rebuilt.
+The filenames below identify the screenshots associated with the original activity. Their publication in this repository remains subject to a final review of the source images.
 
 | Evidence | Planned File |
 |---|---|
@@ -106,7 +106,7 @@ Sensitive credentials, training keys, tokens, and private information will be re
 
 ## Lessons Learned
 
-The rebuild will document practical lessons from the Azure environment, including configuration decisions, troubleshooting, security implications, and service behavior.
+The activity reinforced the importance of understanding the Azure service, the effect of configuration decisions, and the security and operational implications of the resulting setup.
 
 ## Skills Demonstrated
 
@@ -120,7 +120,7 @@ The rebuild will document practical lessons from the Azure environment, includin
 
 ## Conclusion
 
-This project provides a focused practical exercise in scalability & resilience using Microsoft Azure. Rebuilding and documenting the activity strengthens the connection between Azure fundamentals and practical Cloud Security Engineering.
+This project provides a focused practical exercise in scalability & resilience using Microsoft Azure. Completing and documenting the activity strengthened my understanding of Azure fundamentals and their application to Cloud Security Engineering.
 
 ## Project Status
 
