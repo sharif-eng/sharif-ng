@@ -54,7 +54,7 @@ The domain controller provides centralized directory services while the client s
 - Windows domain authentication
 - DNS / domain-resolution concepts
 
-## Implementation Steps
+## Implementation
 
 ### 1. Prepare the Virtual Machines
 
@@ -160,9 +160,9 @@ The domain environment is later extended with:
 
 This separation of responsibilities mirrors the way identity and endpoint administration can be organized in a larger Windows environment.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
