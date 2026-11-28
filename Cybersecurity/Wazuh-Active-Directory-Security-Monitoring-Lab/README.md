@@ -53,7 +53,7 @@ The monitoring environment connects the Windows domain lab to a centralized secu
 - Active Directory
 - Security event monitoring
 
-## Implementation Steps
+## Implementation
 
 ### 1. Prepare the Monitoring Host
 
@@ -158,9 +158,9 @@ The lab follows a simplified SOC monitoring workflow:
 
 The project demonstrates the importance of telemetry collection and centralized visibility when monitoring multiple Windows systems.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
