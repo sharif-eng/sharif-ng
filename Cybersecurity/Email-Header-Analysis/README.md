@@ -39,20 +39,20 @@ The analysis process can be summarized as:
 - Authentication indicators
 - Digital investigation techniques
 
-## Implementation Steps
+## Implementation
 
-### 1. Obtain the Raw Header
+### 1. Obtained the Raw Header
 
 The investigation begins with the raw email header rather than only the rendered email message.
 
 Preserving the original header is important because the investigation depends on technical metadata contained within it.
 
 
-![### 1. Obtain the Raw Header evidence](./assets/01-email-header.png)
+![### 1. Obtained the Raw Header evidence](./assets/01-email-header.png)
 
-### 2. Identify Core Header Fields
+### 2. Identified Core Header Fields
 
-Relevant fields are reviewed, including:
+I reviewed relevant fields, including:
 
 - `From`
 - `To`
@@ -63,33 +63,33 @@ Relevant fields are reviewed, including:
 - Authentication-related fields where present
 
 
-![### 2. Identify Core Header Fields evidence](./assets/02-header-analysis.png)
+![### 2. Identified Core Header Fields evidence](./assets/02-header-analysis.png)
 
-### 3. Analyze Message Routing
+### 3. Analyzed Message Routing
 
-The `Received` headers are examined to understand the path the message took through mail infrastructure.
+I examined the `Received` headers to understand the path the message took through mail infrastructure.
 
 Because email systems can add multiple `Received` entries, the analyst needs to interpret the sequence rather than treating one line in isolation.
 
 
-![### 3. Analyze Message Routing evidence](./assets/04-routing-analysis.png)
+![### 3. Analyzed Message Routing evidence](./assets/04-routing-analysis.png)
 
-### 4. Examine Sender Information
+### 4. Examined Sender Information
 
-Sender-related fields are compared to identify inconsistencies or information requiring further investigation.
+I compared sender-related fields to identify inconsistencies or information requiring further investigation.
 
 The visible sender address is not treated as sufficient evidence on its own.
 
-### 5. Review Authentication Indicators
+### 5. Reviewed Authentication Indicators
 
-Where available, authentication results are examined to understand whether the message provides evidence related to sender-domain authentication.
+Where available, I examined authentication results for evidence related to sender-domain authentication.
 
 These indicators are treated as investigation evidence rather than a complete verdict by themselves.
 
 
-![### 5. Review Authentication Indicators evidence](./assets/03-authentication-analysis.png)
+![### 5. Reviewed Authentication Indicators evidence](./assets/03-authentication-analysis.png)
 
-### 6. Extract Investigation Indicators
+### 6. Extracted Investigation Indicators
 
 Potential indicators are organized from the header, such as:
 
@@ -101,13 +101,13 @@ Potential indicators are organized from the header, such as:
 - Timestamps
 
 
-![### 6. Extract Investigation Indicators evidence](./assets/05-findings.png)
+![### 6. Extracted Investigation Indicators evidence](./assets/05-findings.png)
 
-### 7. Correlate the Evidence
+### 7. Correlated the Evidence
 
-The individual fields are considered together to build a coherent interpretation of the message path and sender infrastructure.
+I considered the individual fields together to interpret the message path and sender infrastructure.
 
-### 8. Document Findings
+### 8. Documented Findings
 
 The final investigation record should distinguish:
 
@@ -130,9 +130,9 @@ A useful investigation table can contain:
 | Authentication | Available results | Sender authentication context |
 | Date | Timestamp | Timeline analysis |
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
