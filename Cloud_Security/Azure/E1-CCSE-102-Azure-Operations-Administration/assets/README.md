@@ -1,7 +1,9 @@
-# Screenshots
+# Practical Lab Screenshots
 
-Store reviewed, redacted screenshots for the four assessment labs here.
+I captured screenshots while completing the four CCSE-102 practical labs. This directory is the visual evidence collection for the assessment.
 
-Use the naming convention `E01-01-description.png`, `E02-01-description.png`, and so on. Add only genuine screenshots captured during your own lab execution. Link each image from the relevant section of the main README or supporting documentation.
+The screenshots are organised by lab identifier (E01 to E04) and numbered sequence. Each published image is intended to support a specific configuration, test, or observed result described in the practical lab report.
 
-No assessment screenshots have been added yet.
+Before publication, screenshots are reviewed for readability and for credentials, tokens, private identifiers, or unrelated personal information. The evidence log and the relevant lab section provide the context for each image.
+
+The practical screenshots have been captured locally. The published collection and its evidence references are being finalised against the original files.
