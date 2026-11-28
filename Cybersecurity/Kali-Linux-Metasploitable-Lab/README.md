@@ -46,7 +46,7 @@ The separation of the lab from production systems is important because the testi
 - Wireshark
 - TCP/IP networking
 
-## Implementation Steps
+## Implementation
 
 ### 1. Prepare the Virtual Lab
 
@@ -150,9 +150,9 @@ The lab follows a simplified assessment workflow:
 
 The project is intentionally performed against a vulnerable training target so that exploitation techniques can be studied without unauthorized access to real systems.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
