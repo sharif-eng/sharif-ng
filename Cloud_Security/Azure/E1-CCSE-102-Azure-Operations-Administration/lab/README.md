@@ -1,14 +1,26 @@
-# Local Assessment Package
+# Local Assessment Environment
 
-The original CCSE-102 assessment package is being used from the local working environment. Keep the supplied package intact and follow its own `START_HERE.md` and lab guides for the exact setup and execution sequence.
+I completed the CCSE-102 practical assessment using the supplied package in my local working environment. The package provided an offline Azure simulator and supporting material for the four practical labs, together with a local Linux health-service exercise.
 
-Expected package components identified during project planning include:
+## Environment components
 
-- `azlocal.py` - offline Azure simulator entry point.
-- Four assessment lab guides.
-- `health_service.py` - local Linux health service.
-- Supplied sample data and templates.
+| Component | Role in my assessment |
+|---|---|
+| `azlocal.py` | Offline simulator entry point used for Azure-style administration exercises. |
+| Lab guides | Defined the requirements and expected scope of E01 to E04. |
+| `health_service.py` | Supported the local Linux health-service practical activity. |
+| Supplied sample data and templates | Supported the relevant configuration, testing, and reporting tasks. |
 
-**Do not assume these files or their versions are present until verified locally.** Record the actual package contents, Python version, operating system, and setup results in the evidence log.
+## How I used the package
 
-Do not copy local caches, virtual environments, credentials, generated state, or temporary files into this directory. Only add a clean, permitted copy of reusable source material if the assessment rules allow redistribution.
+I used the supplied lab guides as the reference for the practical requirements and carried out the exercises in the local environment. The work covered governance and RBAC, compute and networking, storage and recovery, and monitoring and assurance. I also captured screenshots during the practical work.
+
+The package was used as supplied. The original assessment files remain separate from the portfolio documentation so that the source material and my own reporting are distinguishable.
+
+## Environment limitations
+
+The simulator provided a local representation of selected Azure administration tasks. It did not create or manage resources in a live Microsoft Azure subscription. Any configuration state or result produced by the simulator is therefore described as a local simulation result. The Linux health-service checks are identified separately as local service activity.
+
+## Publication note
+
+This directory documents the assessment environment rather than duplicating the full supplied package. Local caches, virtual environments, credentials, temporary files, and generated state are not included in the portfolio repository. Evidence and findings are referenced from the project documentation and evidence directories.
