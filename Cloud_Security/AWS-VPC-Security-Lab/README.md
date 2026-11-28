@@ -53,7 +53,7 @@ Security groups provide traffic controls for resources associated with the relev
 - AWS Management Console
 - IPv4 networking
 
-## Implementation Steps
+## Implementation
 
 ### 1. Design the VPC Address Space
 
@@ -156,9 +156,9 @@ The lab demonstrates several important AWS networking relationships:
 
 The security model depends on the combination of network segmentation, routing, and traffic-control rules.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
