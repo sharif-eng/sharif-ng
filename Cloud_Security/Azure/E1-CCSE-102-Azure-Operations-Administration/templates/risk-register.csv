@@ -1,0 +1,6 @@
+risk_id,lab,asset_or_process,risk_description,threat_or_cause,existing_control,likelihood_1_to_5,impact_1_to_5,risk_score,proposed_treatment,owner,status,evidence_reference
+R-01,,,,,,,,,,,, 
+R-02,,,,,,,,,,,, 
+R-03,,,,,,,,,,,, 
+R-04,,,,,,,,,,,, 
+R-05,,,,,,,,,,,, 
