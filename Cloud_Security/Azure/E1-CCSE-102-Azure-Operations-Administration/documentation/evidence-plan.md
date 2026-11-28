@@ -1,10 +1,10 @@
-# Evidence Plan
+# Evidence Record and Traceability
 
-Use this plan to keep evidence consistent, reviewable, and traceable. Capture evidence during execution rather than recreating it later.
+I captured screenshots while completing the four CCSE-102 practical labs. This document records the naming convention and evidence-handling approach used to organise those materials for review and portfolio publication.
 
-## Naming convention
+## Evidence naming convention
 
-Use the lab number, a two-digit sequence, and a short descriptive label:
+I use the lab identifier, a two-digit sequence, and a short description so that each item can be traced to a practical activity. Examples of the naming pattern include:
 
 - `E01-01-governance-initial-state.png`
 - `E01-02-role-scope.png`
@@ -12,28 +12,26 @@ Use the lab number, a two-digit sequence, and a short descriptive label:
 - `E03-01-storage-configuration.png`
 - `E04-01-monitoring-result.png`
 
-Choose the filename that matches what the screenshot actually shows. These examples are naming guidance, not claims that the evidence already exists.
+These are naming examples only. The final evidence index uses the actual filenames of the screenshots and outputs selected for publication.
 
-## Evidence quality checklist
+## Evidence quality and handling
 
-For every screenshot or transcript:
-1. Show enough context to identify the relevant tool or test.
-2. Include the command or configuration and the resulting output where practical.
-3. Keep text readable and avoid unnecessary cropping.
-4. Capture failures as well as successful verification when they explain troubleshooting.
-5. Remove secrets, tokens, passwords, private identifiers, and unrelated personal information.
-6. Add the evidence item to `../templates/evidence-log.csv` with a short factual description.
+I organised the evidence around the activity it supports. The review considers whether the tool or environment is identifiable, whether the relevant configuration or command and its result are readable, and whether the item supports the finding made in the report. Screenshots and transcripts are also checked for credentials, tokens, private identifiers, and unrelated personal information.
+
+Where an original generated file is relevant to integrity verification, its original form is retained locally. If a redacted version is published, it is identified as a redacted copy. Hashes are reported only where the assessment or workflow required them, with the exact file identified.
 
 ## Evidence categories
 
-| Category | Preferred location | Examples |
+| Category | Project location | Purpose |
 |---|---|---|
-| Visual proof | `assets/` | Configuration state, command output, service response |
-| Command transcript | `evidence/` | Relevant commands and their actual output |
-| Machine-readable output | `evidence/` | Simulator JSON or integrity-check output |
-| Risk assessment | `templates/risk-register.csv` | Identified risk, likelihood, impact, mitigation |
-| Final narrative | `reports/` | Technical report and supporting summary |
+| Screenshots | `assets/` | Visual record of configuration, tests, and observed results. |
+| Command transcripts | `evidence/` | Record of relevant commands and their actual output. |
+| Machine-readable output | `evidence/` | Simulator exports and verification output used to support findings. |
+| Risk assessment | `templates/risk-register.csv` | Structured record of identified risks and their treatment. |
+| Final narrative | `reports/` | Consolidated technical account of the assessment. |
 
-## Integrity and authenticity
+## Traceability
 
-Keep original generated files unchanged when their integrity is part of the assessment. If a redacted copy is needed for publication, retain the original locally and clearly identify the published copy as redacted. Record hashes only when the assessment or workflow requires them, and state which exact file was hashed.
+Each published evidence item is associated with the relevant lab and a short factual description in the evidence log. Findings in the practical lab report are linked to the material that supports them. The distinction between simulator output and local Linux service output is preserved throughout the record.
+
+The practical screenshots were captured locally. Their final filenames, publication status, and detailed references are being reconciled with the original files before the consolidated report is finalised.
