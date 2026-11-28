@@ -4,9 +4,9 @@
 
 ## Introduction
 
-Deploy Azure resources from an Azure Resource Manager template to practice repeatable infrastructure deployment.
+I deployed Azure resources from an Azure Resource Manager template and reviewed how template-based provisioning supports repeatable infrastructure deployment.
 
-This project is being rebuilt from the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable practical laboratory portfolio. The source portfolio records the activity as completed. The GitHub version is structured for a fresh independent rebuild with new screenshots.
+I completed the original practical activity as part of the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable laboratory portfolio. This README records the implementation and the infrastructure-as-code concepts demonstrated by the activity.
 
 ## Objectives
 
