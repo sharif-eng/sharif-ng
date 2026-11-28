@@ -41,20 +41,20 @@ The project is designed around defensive investigation rather than interacting w
 - SOC investigation concepts
 - MITRE ATT&CK-style technique mapping
 
-## Implementation Steps
+## Implementation
 
-### 1. Preserve the Suspicious Email
+### 1. Preserved the Suspicious Email
 
-The original suspicious message is treated as the primary investigation artifact.
+I treated the original suspicious message as the primary investigation artifact.
 
 Relevant content and metadata are preserved before analysis so that the investigation remains evidence-based.
 
 
-![### 1. Preserve the Suspicious Email evidence](./assets/01-suspicious-email.png)
+![### 1. Preserved the Suspicious Email evidence](./assets/01-suspicious-email.png)
 
-### 2. Identify Phishing Indicators
+### 2. Identified Phishing Indicators
 
-The message is reviewed for indicators such as:
+I reviewed the message for indicators such as:
 
 - Suspicious sender information
 - Unexpected requests
@@ -67,17 +67,17 @@ The message is reviewed for indicators such as:
 The presence of one indicator is not automatically treated as proof. Indicators are correlated.
 
 
-![### 2. Identify Phishing Indicators evidence](./assets/02-phishing-indicators.png)
+![### 2. Identified Phishing Indicators evidence](./assets/02-phishing-indicators.png)
 
-### 3. Extract URLs and Domains
+### 3. Extracted URLs and Domains
 
-Links and domains contained in the message are identified and separated into investigation artifacts.
+I identified links and domains in the message and treated them as separate investigation artifacts.
 
 The purpose is to understand what infrastructure the message attempts to direct the recipient toward.
 
-### 4. Analyze the URLs
+### 4. Analyzed the URLs
 
-The URLs are reviewed for characteristics that may indicate suspicious behavior, including:
+I reviewed the URLs for characteristics that may indicate suspicious behavior, including:
 
 - Domain mismatches
 - Unusual paths
@@ -86,20 +86,20 @@ The URLs are reviewed for characteristics that may indicate suspicious behavior,
 - Credential-collection patterns
 
 
-![### 4. Analyze the URLs evidence](./assets/03-url-analysis.png)
+![### 4. Analyzed the URLs evidence](./assets/03-url-analysis.png)
 
-### 5. Analyze Domains
+### 5. Analyzed Domains
 
-The associated domains are examined as separate indicators.
+I examined the associated domains as separate indicators.
 
 Domain analysis helps distinguish the visible branding or sender identity from the infrastructure referenced by the message.
 
 
-![### 5. Analyze Domains evidence](./assets/04-domain-analysis.png)
+![### 5. Analyzed Domains evidence](./assets/04-domain-analysis.png)
 
-### 6. Extract Indicators of Compromise
+### 6. Extracted Indicators of Compromise
 
-Relevant indicators are organized into categories such as:
+I organized relevant indicators into categories such as:
 
 | Indicator Type | Example Evidence |
 |---|---|
@@ -111,15 +111,15 @@ Relevant indicators are organized into categories such as:
 
 Only indicators actually present in the investigation evidence should be recorded.
 
-### 7. Map Observed Techniques
+### 7. Mapped Observed Techniques
 
-Observed behaviors can be mapped to relevant phishing or credential-access techniques where the evidence supports the mapping.
+I mapped observed behaviours to relevant phishing or credential-access techniques only where the evidence supported the mapping.
 
 The goal is to describe what the message attempts to achieve rather than assigning a technique without supporting evidence.
 
-### 8. Document the Investigation Finding
+### 8. Documented the Investigation Finding
 
-The final record should clearly separate:
+The investigation record separates:
 
 - Evidence observed
 - Indicators extracted
@@ -129,7 +129,7 @@ The final record should clearly separate:
 - Recommended defensive action
 
 
-![### 8. Document the Investigation Finding evidence](./assets/05-investigation-findings.png)
+![### 8. Documented the Investigation Finding evidence](./assets/05-investigation-findings.png)
 
 ## Configuration / Technical Details
 
@@ -145,9 +145,9 @@ The investigation uses a simple analyst workflow:
 
 This workflow can be adapted to phishing triage in a SOC environment.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
