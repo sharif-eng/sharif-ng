@@ -1,7 +1,9 @@
 # Execution Evidence
 
-Store reviewed command transcripts, simulator exports, verification output, and other machine-readable evidence here.
+This directory is reserved for the execution records that support my CCSE-102 practical lab report. Relevant material includes command transcripts, simulator exports, verification output, and other machine-readable records produced during the assessment.
 
-Keep source output intact when integrity matters. Do not include credentials, tokens, secrets, private keys, or unrelated personal data. Reference each published item in the evidence log.
+I distinguish output from the offline Azure simulator from results produced by the local Linux health service. This keeps the source and scope of each observation clear.
 
-No execution evidence has been added yet.
+Original generated files are retained locally where their integrity matters. Any material selected for publication is reviewed for credentials, tokens, secrets, private keys, and unrelated personal information. Published items are referenced in the evidence log and the corresponding lab report.
+
+The practical work has been completed. The execution records selected for publication are being checked and mapped to the findings before the evidence collection is considered final.
