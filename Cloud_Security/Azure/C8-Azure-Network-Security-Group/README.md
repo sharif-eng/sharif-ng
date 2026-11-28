@@ -68,9 +68,9 @@ I tested or inspected the configuration and reviewed the evidence showing the ob
 
 ![Verify the Result evidence](./assets/04-nsg-association.png)
 
-### 5. Review the Final State
+### 5. Reviewed the Final State
 
-Review the completed resource as part of the wider Azure environment and record the important technical decisions.
+I reviewed the completed resource in the context of the wider Azure environment and recorded the relevant technical considerations.
 
 ![Review the Final State evidence](./assets/05-connectivity-test.png)
 
@@ -88,7 +88,7 @@ The technical record identifies what I configured, why I configured it, the scop
 
 ## Screenshots and Evidence
 
-The filenames below identify the screenshots associated with the original activity. Their publication in this repository remains subject to a final review of the source images.
+The filenames below are the intended evidence references for this activity. Repository copies remain subject to final review of the original images.
 
 | Evidence | Planned File |
 |---|---|
@@ -100,12 +100,9 @@ The filenames below identify the screenshots associated with the original activi
 
 Sensitive credentials, training keys, tokens, and private information will be removed before screenshots are uploaded.
 
-## Challenges
+## Challenges and Lessons Learned
 
-- Reproducing the guided configuration independently.
-- Understanding the relationship between the Azure service and the security or operational objective.
-- Verifying the final state instead of relying only on a completion screen.
-- Capturing clean evidence without exposing sensitive information.
+The activity required attention to the relationship between the Azure configuration and its security or operational purpose. I reviewed the resulting state rather than relying only on a completion screen, and considered how to preserve supporting evidence without exposing sensitive information.
 
 ## Lessons Learned
 
