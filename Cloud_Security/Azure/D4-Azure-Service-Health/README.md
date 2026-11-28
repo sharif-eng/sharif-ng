@@ -4,18 +4,18 @@
 
 ## Introduction
 
-Review Azure Service Health options for incidents, planned maintenance, and health advisories affecting Azure resources.
+I reviewed Azure Service Health information about incidents, planned maintenance, and health advisories affecting Azure resources.
 
-This project is being rebuilt from the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable practical laboratory portfolio. The source portfolio records the activity as completed. The GitHub version is structured for a fresh independent rebuild with new screenshots.
+I completed the original practical activity as part of the **ICDFA Azure Fundamentals CCSE-F101 (AZ-900)** Skillable laboratory portfolio. This README records the activity and the evidence associated with the work.
 
 ## Objectives
 
-- Rebuild the activity in Azure.
-- Understand the service or control instead of only following steps.
-- Apply the relevant cloud security, governance, monitoring, or operational concepts.
-- Verify the final configuration.
-- Capture clean technical evidence.
-- Document challenges and lessons learned.
+- I completed the activity in the Skillable practical environment.
+- I examined the service or control and its operational role.
+- I applied the cloud security, governance, monitoring, and operational concepts covered by the exercise.
+- I checked the final configuration.
+- I captured technical evidence of the activity.
+- I recorded the relevant challenges and lessons learned.
 
 ## Environment / Architecture
 
@@ -29,34 +29,36 @@ Sensitive credentials, tokens, subscription identifiers, and private information
 
 ## Tools & Technologies
 
-- Azure Service Health\n- Service Incidents\n- Maintenance
+- Azure Service Health
+- Service Incidents
+- Maintenance
 - Microsoft Azure Portal
 - Microsoft Learn / Skillable
 - Azure CLI or Cloud Shell where applicable
 
-## Implementation Steps
+## Implementation
 
-### 1. Define the Lab Objective
+### 1. Established the Lab Objective
 
-Establish the service objective and identify the evidence needed to prove the result.
+I established the service objective and identified the evidence relevant to the activity.
 
 ![Objective evidence](./assets/01-service-health-overview.png)
 
-### 2. Configure the Azure Resource
+### 2. Configured the Azure Resource
 
-Create or open the required resource and configure the core settings.
+I created or opened the required resource and configured its core settings.
 
 ![Configuration evidence](./assets/02-service-incidents.png)
 
-### 3. Apply the Control or Configuration
+### 3. Applied the Control or Configuration
 
-Apply the relevant Azure configuration and review its scope and security implications.
+I applied the required Azure configuration and reviewed its scope and security implications.
 
 ![Control evidence](./assets/03-planned-maintenance.png)
 
-### 4. Verify the Result
+### 4. Verified the Result
 
-Test or inspect the final configuration and capture evidence.
+I tested or inspected the final configuration and reviewed the resulting evidence.
 
 ![Verification evidence](./assets/04-health-advisories.png)
 
@@ -69,11 +71,11 @@ Test or inspect the final configuration and capture evidence.
 | Practical capability | service health, incident awareness, planned maintenance, operational readiness |
 | Evidence | Azure configuration and verification screenshots |
 
-Document what was configured, why it was configured, what scope it affected, and how the result was verified.
+The technical record identifies what I configured, why I configured it, the scope affected, and how I reviewed the result.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Fresh screenshots will be uploaded to the `assets/` directory after the lab is rebuilt.
+The filenames below identify the screenshots associated with the original activity. Their publication in this repository remains subject to a final review of the source images.
 
 - `assets/01-service-health-overview.png`
 - `assets/02-service-incidents.png`
@@ -91,7 +93,7 @@ Sensitive credentials, training keys, tokens, and private information will be re
 
 ## Lessons Learned
 
-The rebuild will document practical lessons from the Azure environment, including configuration decisions, troubleshooting, security implications, and service behavior.
+The activity reinforced the importance of understanding the Azure service, the effect of configuration decisions, and the security and operational implications of the resulting setup.
 
 ## Skills Demonstrated
 
