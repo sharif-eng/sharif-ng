@@ -14,6 +14,8 @@ The GitHub versions are structured as repeatable practical projects. Fresh scree
 
 ## Projects
 
+| [CCSE-102 Azure Operations and Administration](./E1-CCSE-102-Azure-Operations-Administration/) | Four-lab assessment: governance, compute/network, storage/recovery, monitoring & assurance |
+
 | Project | Focus |
 |---|---|
 | [Deploy a Static Website with Azure Blob Storage](./A1-Azure-Blob-Static-Website/) | Azure Storage |

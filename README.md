@@ -40,6 +40,14 @@ Practical AWS networking lab covering VPC design, IPv4 CIDR addressing, subnets,
 
 **<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/VPC-FF9900?style=flat-square&logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/Subnets-FF9900?style=flat-square" /> <img src="https://img.shields.io/badge/Routing-1D8102?style=flat-square" /> <img src="https://img.shields.io/badge/Security%20Groups-D13212?style=flat-square" />**
 
+### Azure Operations and Administration Assessment
+
+**[CCSE-102 Azure Operations and Administration](https://github.com/sharif-eng/sharif-ng/tree/assessment/ccse-102-azure-operations/Cloud_Security/Azure/E1-CCSE-102-Azure-Operations-Administration)**
+
+Four-lab practical assessment covering governance and RBAC, compute and network operations, storage and recovery, and monitoring and assurance. The project documents an offline Azure simulator and local Linux service, with evidence and conclusions added after verified execution.
+
+**<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/Operations-232F3E?style=flat-square" /> <img src="https://img.shields.io/badge/RBAC-6A1B9A?style=flat-square" /> <img src="https://img.shields.io/badge/Monitoring-5C2D91?style=flat-square" />**
+
 ### Azure Cloud Security
 
 **[Microsoft Entra ID and RBAC Employee Access](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/A4-Entra-ID-RBAC-Employee-Access)**
