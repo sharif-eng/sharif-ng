@@ -60,7 +60,7 @@ The LANs are intentionally separated into different IPv4 networks so that traffi
 - ICMP / ping
 - Cisco IOS verification commands
 
-## Implementation Steps
+## Implementation
 
 ### 1. Build the Network Topology
 
@@ -133,7 +133,7 @@ These routes tell each router how to reach the remote LAN through the other rout
 
 ### 7. Verify the Routing Configuration
 
-The router configuration and routing information were checked before performing end-to-end tests.
+I checked the router configuration and routing information before performing end-to-end tests.
 
 Useful verification commands include:
 
@@ -190,9 +190,9 @@ Traffic destined for `192.168.10.0/24` leaves R2 through next hop `10.0.0.1`.
 
 This project demonstrates the distinction between a directly connected network and a remote network that requires an explicit route.
 
-## Screenshots & Evidence
+## Screenshots and Evidence
 
-Screenshots will be added to the `assets/` directory after the project evidence is uploaded.
+The evidence index below records the screenshots associated with this project. Repository copies are pending final review and publication.
 
 | Evidence | Planned File |
 |---|---|
