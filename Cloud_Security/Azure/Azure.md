@@ -8,40 +8,39 @@
 
 ## Introduction
 
-This section documents the Azure projects developed from my ICDFA Azure Fundamentals CCSE-F101 (AZ-900) Skillable practical portfolio. The source evidence register contains 25 activities: eight full hands-on labs and seventeen guided challenges. fileciteturn212file0L27-L65
+This section records my practical work with Microsoft Azure through the ICDFA Azure Fundamentals CCSE-F101 (AZ-900) Skillable portfolio. The original evidence register covered 25 activities: eight full hands-on labs and seventeen guided challenges.
 
-The GitHub versions are structured as repeatable practical projects. Fresh screenshots will be uploaded after each activity is rebuilt.
+I documented the activities as individual projects so that each service, configuration area, and practical learning outcome can be reviewed independently. The project READMEs distinguish the original Skillable activities from any later independent rebuild or additional evidence published to GitHub.
 
 ## Projects
 
-| [CCSE-102 Azure Operations and Administration](./E1-CCSE-102-Azure-Operations-Administration/) | Four-lab assessment: governance, compute/network, storage/recovery, monitoring & assurance |
-
 | Project | Focus |
 |---|---|
+| [CCSE-102 Azure Operations and Administration](./E1-CCSE-102-Azure-Operations-Administration/) | Four-lab assessment: governance and RBAC, compute and network, storage and recovery, monitoring and assurance |
 | [Deploy a Static Website with Azure Blob Storage](./A1-Azure-Blob-Static-Website/) | Azure Storage |
-| [Azure Resource Organization and Protection with Tags and Locks](./A2-Azure-Tags-and-Locks/) | Governance & Protection |
+| [Azure Resource Organization and Protection with Tags and Locks](./A2-Azure-Tags-and-Locks/) | Governance and Protection |
 | [Azure Functions HTTP Endpoint](./A3-Azure-Functions-HTTP-Endpoint/) | Serverless Security |
-| [Microsoft Entra ID and RBAC Employee Access](./A4-Entra-ID-RBAC-Employee-Access/) | Identity & Access |
+| [Microsoft Entra ID and RBAC Employee Access](./A4-Entra-ID-RBAC-Employee-Access/) | Identity and Access |
 | [Secure Azure File Sharing](./A5-Azure-Secure-File-Sharing/) | Data Security |
-| [Azure Cost Guardrails with Budgets and Alerts](./A6-Azure-Cost-Guardrails/) | Governance & Cost Security |
-| [Azure Service Health and Activity Log Monitoring](./A7-Azure-Service-Health-Activity-Alerts/) | Monitoring & Operations |
+| [Azure Cost Guardrails with Budgets and Alerts](./A6-Azure-Cost-Guardrails/) | Governance and Cost Management |
+| [Azure Service Health and Activity Log Monitoring](./A7-Azure-Service-Health-Activity-Alerts/) | Monitoring and Operations |
 | [Azure Resource Management with Cloud Shell and Azure CLI](./A8-Azure-Cloud-Shell-CLI/) | Cloud Operations |
 | [Azure Function App Deployment](./B1-Azure-Function-App/) | Serverless Compute |
 | [Azure Logic App Workflow](./B2-Azure-Logic-App/) | Serverless Automation |
-| [Azure Availability Set for High Availability](./B3-Azure-Availability-Set/) | Availability & Resilience |
-| [Azure Virtual Machine Scale Set](./B4-Azure-VM-Scale-Set/) | Scalability & Resilience |
+| [Azure Availability Set for High Availability](./B3-Azure-Availability-Set/) | Availability and Resilience |
+| [Azure Virtual Machine Scale Set](./B4-Azure-VM-Scale-Set/) | Scalability and Resilience |
 | [Azure Resource Group Management](./C1-Azure-Resource-Groups/) | Resource Governance |
 | [Azure Cloud Shell Command Execution](./C2-Azure-Cloud-Shell-Commands/) | Cloud Operations |
 | [Azure DDoS Protection Plan](./C3-Azure-DDoS-Protection/) | Network Security |
-| [Azure Key Vault Encryption and Secrets Management](./C4-Azure-Key-Vault/) | Data & Secrets Security |
-| [Azure Role-Based Access Control](./C5-Azure-RBAC/) | Identity & Access |
+| [Azure Key Vault Encryption and Secrets Management](./C4-Azure-Key-Vault/) | Data and Secrets Security |
+| [Azure Role-Based Access Control](./C5-Azure-RBAC/) | Identity and Access |
 | [Azure Virtual Machine Deployment](./C6-Azure-Virtual-Machine/) | Compute Security |
 | [Microsoft Entra Users and Groups](./C7-Entra-Users-and-Groups/) | Identity Management |
 | [Azure Network Security Group](./C8-Azure-Network-Security-Group/) | Network Security |
 | [Azure Resource Deployment with ARM Template](./D1-Azure-ARM-Template/) | Infrastructure as Code |
-| [Azure Resource Lock Protection](./D2-Azure-Resource-Lock/) | Governance & Protection |
-| [Azure Monitor Resource Monitoring](./D3-Azure-Monitor/) | Monitoring & Operations |
-| [Azure Service Health](./D4-Azure-Service-Health/) | Monitoring & Reliability |
+| [Azure Resource Lock Protection](./D2-Azure-Resource-Lock/) | Governance and Protection |
+| [Azure Monitor Resource Monitoring](./D3-Azure-Monitor/) | Monitoring and Operations |
+| [Azure Service Health](./D4-Azure-Service-Health/) | Monitoring and Reliability |
 | [Azure Cost Management](./D5-Azure-Cost-Management/) | Cloud Governance |
 
 ## Skills Demonstrated
@@ -61,7 +60,7 @@ The GitHub versions are structured as repeatable practical projects. Fresh scree
 
 ## Career Direction
 
-These projects support my primary direction toward **Cloud Security Engineering**, with Azure as a secondary cloud platform alongside my AWS work. The portfolio emphasizes identity, network, data, compute, monitoring, governance, and resilience, which are core areas of Azure security guidance. citeturn0search2turn0search4
+These projects support my direction toward **Cloud Security Engineering**. AWS remains my primary cloud platform, while Azure provides additional practical experience with Microsoft cloud identity, network security, data protection, monitoring, governance, and resilience.
 
 ## Author
 
