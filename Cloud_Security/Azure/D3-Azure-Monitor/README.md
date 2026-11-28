@@ -75,7 +75,7 @@ The technical record identifies what I configured, why I configured it, the scop
 
 ## Screenshots and Evidence
 
-The filenames below identify the screenshots associated with the original activity. Their publication in this repository remains subject to a final review of the source images.
+The filenames below are the intended evidence references for this activity. Repository copies remain subject to final review of the original images.
 
 - `assets/01-azure-monitor.png`
 - `assets/02-metrics.png`
@@ -84,12 +84,9 @@ The filenames below identify the screenshots associated with the original activi
 
 Sensitive credentials, training keys, tokens, and private information will be removed before upload.
 
-## Challenges
+## Challenges and Lessons Learned
 
-- Reproducing the guided configuration independently.
-- Understanding the relationship between the Azure service and the operational or security objective.
-- Verifying the final state rather than relying only on completion status.
-- Capturing evidence without exposing sensitive information.
+The activity required attention to the relationship between the Azure configuration and its operational or security purpose. I reviewed the resulting state rather than relying only on completion status, and considered how to preserve supporting evidence without exposing sensitive information.
 
 ## Lessons Learned
 
