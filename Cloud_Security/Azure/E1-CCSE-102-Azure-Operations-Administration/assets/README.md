@@ -1,9 +1,12 @@
-# Practical Lab Screenshots
+# Practical Screenshots
 
-I captured screenshots while completing the four CCSE-102 practical labs. This directory is the visual evidence collection for the assessment.
+The assessment produced 24 screenshots, grouped by the original lab identifiers:
 
-The screenshots are organised by lab identifier (E01 to E04) and numbered sequence. Each published image is intended to support a specific configuration, test, or observed result described in the practical lab report.
+- E01: `GR1-L1.png`, `GR2-L1.png`
+- E02: `NL1-L2.png` through `NL7-L2.png`
+- E03: `SBR1-L3.png` through `SBR6-L3.png`
+- E04: `MA1-L4.png` through `MA9-L4.png`
 
-Before publication, screenshots are reviewed for readability and for credentials, tokens, private identifiers, or unrelated personal information. The evidence log and the relevant lab section provide the context for each image.
+The screenshots are preserved in the assessment submission archive and mapped in [the evidence index](../evidence/evidence-index.md). The actual PNG files still need to be copied into this directory from that archive before the repository can display them inline. The public copy should be checked for registration numbers, personal data, credentials, and secrets before upload.
 
-The practical screenshots have been captured locally. The published collection and its evidence references are being finalised against the original files.
+Do not treat the screenshot filenames listed here as proof that the PNG files are already committed.
