@@ -34,7 +34,7 @@ The goal is to understand how infrastructure is **designed, connected, protected
 
 ### Cloud Security
 
-**[AWS VPC Security Lab](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/AWS-VPC-Security-Lab)**
+**[AWS VPC Security Lab](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/AWS%20Cloud/AWS%20Foundation/AWS-VPC-Security-Lab)**
 
 Practical AWS networking lab covering VPC design, IPv4 CIDR addressing, subnets, route tables, Internet Gateway configuration, security groups, connectivity, and cloud-network security fundamentals.
 
@@ -42,7 +42,7 @@ Practical AWS networking lab covering VPC design, IPv4 CIDR addressing, subnets,
 
 ### Azure Operations and Administration Assessment
 
-**[CCSE-102 Azure Operations and Administration](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/E1-CCSE-102-Azure-Operations-Administration)**
+**[CCSE-102 Azure Operations and Administration](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/Azure%20Operations/E1-CCSE-102-Azure-Operations-Administration)**
 
 Four-lab practical assessment covering governance and RBAC, compute and network operations, storage and recovery, and monitoring and assurance. I completed the exercises using an offline Azure simulator and a local Linux service, with evidence and conclusions documented separately from live Azure deployments.
 
@@ -50,25 +50,25 @@ Four-lab practical assessment covering governance and RBAC, compute and network 
 
 ### Azure Cloud Security
 
-**[Microsoft Entra ID and RBAC Employee Access](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/A4-Entra-ID-RBAC-Employee-Access)**
+**[Microsoft Entra ID and RBAC Employee Access](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/AZ-900-Projects/A4-Entra-ID-RBAC-Employee-Access)**
 
 Practical Azure identity and access project covering Microsoft Entra ID, Azure RBAC, role scope, and least-privilege access.
 
 **<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/RBAC-6A1B9A?style=flat-square" />**
 
-**[Azure Network Security Group](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/C8-Azure-Network-Security-Group)**
+**[Azure Network Security Group](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/AZ-900-Projects/C8-Azure-Network-Security-Group)**
 
 Practical Azure network security project covering NSG traffic rules, association, and connectivity verification.
 
 **<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/NSG-D13212?style=flat-square" /> <img src="https://img.shields.io/badge/Network%20Security-232F3E?style=flat-square" />**
 
-**[Azure Key Vault Encryption and Secrets Management](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/C4-Azure-Key-Vault)**
+**[Azure Key Vault Encryption and Secrets Management](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/AZ-900-Projects/C4-Azure-Key-Vault)**
 
 Practical Azure data-security project focused on centralized key and secret management using Azure Key Vault.
 
 **<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/Key%20Vault-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />**
 
-**[Azure Monitor Resource Monitoring](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/D3-Azure-Monitor)**
+**[Azure Monitor Resource Monitoring](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/AZ-900-Projects/D3-Azure-Monitor)**
 
 Practical Azure monitoring project covering metrics, logs, resource health, and operational visibility.
 
@@ -128,8 +128,8 @@ Completed BSc Computer Science final-year project developed for internship manag
 
 | Project | Focus |
 |---|---|
-| [AWS VPC Security Lab](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/AWS-VPC-Security-Lab) | VPC architecture, routing & network security |
-| [Azure Cloud Security Projects](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/Azure/Azure.md) | Azure identity, network security, Key Vault, monitoring, governance & cloud operations |
+| [AWS VPC Security Lab](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/AWS%20Cloud/AWS%20Foundation/AWS-VPC-Security-Lab) | VPC architecture, routing & network security |
+| [Azure Cloud Security Projects](https://github.com/sharif-eng/sharif-ng/tree/main/Cloud_Security/MS%20Azure/AZ-900-Projects/README.md) | Azure identity, network security, Key Vault, monitoring, governance & cloud operations |
 
 ## Academic Project
 
@@ -205,13 +205,14 @@ I use hands-on labs and projects to turn concepts into practical experience. Eac
 sharif-ng/
 │
 ├── Cloud_Security/
-│   ├── AWS-VPC-Security-Lab/
-│   └── Azure/
-│       ├── A1-Azure-Blob-Static-Website/
-│       ├── A4-Entra-ID-RBAC-Employee-Access/
-│       ├── C4-Azure-Key-Vault/
-│       ├── C8-Azure-Network-Security-Group/
-│       └── D3-Azure-Monitor/
+│   ├── AWS Cloud/
+│   │   └── AWS Foundation/
+│   │       └── AWS-VPC-Security-Lab/
+│   └── MS Azure/
+│       ├── AZ-900-Projects/
+│       │   ├── A1–A8, B1–B4, C1–C8, D1–D5
+│       └── Azure Operations/
+│           └── E1-CCSE-102-Azure-Operations-Administration/
 │
 ├── Cybersecurity/
 │   ├── Kali-Linux-Metasploitable-Lab/

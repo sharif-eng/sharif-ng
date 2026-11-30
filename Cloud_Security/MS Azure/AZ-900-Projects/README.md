@@ -1,4 +1,4 @@
-# Azure Cloud Security Projects
+# AZ-900 Azure Projects
 
 <p align="center">
 <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
@@ -16,7 +16,7 @@ I documented the activities as individual projects so that each service, configu
 
 | Project | Focus |
 |---|---|
-| [CCSE-102 Azure Operations and Administration](./E1-CCSE-102-Azure-Operations-Administration/) | Four-lab assessment: governance and RBAC, compute and network, storage and recovery, monitoring and assurance |
+| [CCSE-102 Azure Operations and Administration](../Azure Operations/E1-CCSE-102-Azure-Operations-Administration/) | Four-lab assessment: governance and RBAC, compute and network, storage and recovery, monitoring and assurance |
 | [Deploy a Static Website with Azure Blob Storage](./A1-Azure-Blob-Static-Website/) | Azure Storage |
 | [Azure Resource Organization and Protection with Tags and Locks](./A2-Azure-Tags-and-Locks/) | Governance and Protection |
 | [Azure Functions HTTP Endpoint](./A3-Azure-Functions-HTTP-Endpoint/) | Serverless Security |
