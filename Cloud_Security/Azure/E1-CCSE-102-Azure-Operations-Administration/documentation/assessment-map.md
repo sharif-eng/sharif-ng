@@ -1,87 +1,138 @@
-# Practical Lab Reports
+# CCSE-102 Practical Assessment — Lab Explanations
 
-This document records my work across the four CCSE-102 practical labs. I completed the practical exercises in the supplied offline simulator and local Linux environment. The sections below retain the assessment structure while describing the purpose, implementation, verification, and learning from my work.
+## Environment and scope
 
-The assessment guides defined the required tasks and marking criteria. I used them as the reference for the exercises and documented the work in my own words. Exact configuration values and outcomes are included only after matching them to the corresponding screenshots or execution records.
+I performed the assessment using the supplied local Azure-style simulator and a localhost Linux health service. The simulator models selected administration concepts; it is not Azure CLI, does not authenticate against Microsoft Entra ID, and does not provision actual Azure resources. All simulated resource states, network decisions, policy findings, metrics, and audit events must be interpreted within that boundary.
 
-## E01 - Governance and RBAC
+## E01 — Governance and role-based access control
 
-### Objective
-The objective of this lab was to examine how governance controls and role-based access control could be used to organise resources, manage permissions, and enforce least-privilege access.
+### Work performed and observed result
 
-### Implementation
-I completed the governance and access-control activities in the supplied simulator. My work covered the resource scope and governance settings, role-based permissions, and the access-control checks required by the lab. The exact settings and role assignments are to be stated alongside the matching evidence.
+I initialised the simulator and created the resource group `rg-icdfa-lab`, using the tags `environment=training` and `owner=Student`. I checked the analyst's write permission and attempted a VM creation as analyst. The permission check returned `permitted: false`, and the VM creation attempt was denied. I also exercised resource-group lock and unlock operations. The captured policy check reported one item checked and zero findings.
 
-### Results and verification
-I carried out the required access checks and reviewed the simulator responses. The final report records the actual permitted and denied operations, together with the relevant output, rather than treating a configured setting alone as proof of enforcement.
+The generated simulator inventory lists `student-admin` as Owner and `auditor` as Reader at subscription scope.
 
-### Evidence
-I captured screenshots during this lab. The published evidence references will identify the relevant resource configuration, role scope, and access-check results.
+### Explanation
 
-### Challenges and lessons learned
-This exercise reinforced the importance of assigning permissions at the correct scope and limiting access to the level required for a task. My final reflection will include the specific issue I encountered, if any, and how the evidence shows it was resolved.
+- **Owner vs Reader:** Owner is a highly privileged role that can manage resources and access assignments within its scope. Reader can inspect resources but does not grant permission to change them. The separation supports administrative control and independent audit visibility.
+- **Scope:** Azure role assignments can be applied at management-group, subscription, resource-group, or individual-resource scope. A higher-level assignment can apply to descendants, so broad scopes increase the impact of excessive permissions.
+- **Tags:** Tags are key-value metadata used for resource ownership, environment classification, inventory, cost allocation, and governance. The lab tags identify the resource group as training and record its owner.
+- **Locks:** A CanNotDelete lock protects against deletion while allowing normal permitted operations; a ReadOnly lock blocks modifications as well as deletion. The practical exercise demonstrated locking and unlocking. The final inventory showed the group unlocked, so a production environment should apply a lock according to its protection requirements.
+- **Simulator limitation:** The exercise models selected RBAC decisions. It does not reproduce Entra ID authentication, token issuance, the full Azure role-definition/condition model, or enforcement against real Azure Resource Manager resources.
 
-## E02 - Compute and Network
+### Finding
 
-### Objective
-The objective of this lab was to practise compute-resource administration, review network access controls, and verify the local Linux health service.
-
-### Implementation
-I completed the compute and network activities in the assessment environment. This included the required compute lifecycle work, network security configuration, and local health-service checks. The detailed record will identify the actual rules, resource settings, and commands shown in my evidence.
-
-### Results and verification
-I reviewed the results returned by the simulator and the local service. The report distinguishes compute and network simulation results from responses produced by the local Linux service. Any failed or unexpected test is recorded as observed.
+The denied analyst write operation demonstrates the tested least-privilege restriction in the simulator. Subscription-level Owner assignments remain highly privileged and should be limited and reviewed.
 
 ### Evidence
-I captured screenshots during the lab. The evidence references will map to the compute state, network access tests, and health-service verification.
 
-### Challenges and lessons learned
-The lab provided practical experience in reviewing network exposure and checking a service independently of its configuration. The final report will connect the specific observations and troubleshooting steps to the corresponding evidence.
+`GR1-L1.png`, `GR2-L1.png`.
 
-## E03 - Storage and Recovery
+## E02 — Compute, network security, and Linux service
 
-### Objective
-The objective of this lab was to assess storage configuration and data-protection controls, and to practise backup, recovery, and data-integrity verification.
+### Work performed and observed result
 
-### Implementation
-I completed the storage and recovery activities using the supplied assessment environment. My work included the required storage settings, sample-data operations, backup and restore tasks, and integrity checks. Exact settings and verification values will be reported from the generated files and screenshots.
+I created and started the simulated VM `vm-demo`, recorded as an Ubuntu simulated record with size B1s. I created `nsg-demo` with a default-deny posture and an allow rule for TCP/22 from `192.168.56.0/24`.
 
-### Results and verification
-I reviewed the outcomes of the storage, backup, and restore operations. The final findings distinguish a successful operation from a verified recovery, and identify any integrity-check result or limitation shown by the evidence.
+The test from `192.168.56.20` to TCP/22 was allowed. The test from `203.0.113.20` was denied. I temporarily introduced a broad TCP/22 rule from `0.0.0.0/0` as a controlled test. The policy check identified SSH allowed from any IPv4 source; I removed the temporary rule and checked the policy again.
 
-### Evidence
-I captured screenshots during this lab. Published references will point to the storage configuration, backup and restore activity, and integrity-verification results.
+The local health service returned a healthy response at `http://127.0.0.1:8088/health`; the listener was bound to loopback.
 
-### Challenges and lessons learned
-This exercise highlighted the relationship between storage access controls, recoverability, and data integrity. The final reflection will document the specific challenges and the evidence-backed outcome of the recovery checks.
+### Explanation
 
-## E04 - Monitoring and Assurance
+- **Allow vs deny:** The trusted test source matched the configured subnet allow rule. The external test source did not match it and was denied by the default-deny posture.
+- **Why unrestricted SSH is risky:** `0.0.0.0/0` represents all IPv4 source addresses. If routed to an exposed SSH endpoint, this permits connection attempts from any IPv4 source and increases exposure to scanning, credential attacks, and exploitation attempts. In this exercise it was a temporary test rule, detected by policy and removed; it is not evidence of a production service exposed to the internet.
+- **Local health service:** A healthy response confirms that the local process answered the health request. A listener on `127.0.0.1` confirms loopback binding and does not establish public reachability.
 
-### Objective
-The objective of this lab was to assess monitoring and alerting, investigate recorded activity, and use operational evidence to evaluate risks.
+### Finding
 
-### Implementation
-I completed the monitoring and assurance activities in the supplied environment. My work covered the required monitoring configuration, alert-condition tests, audit review, and risk-assessment tasks. The final record will state the actual alert conditions and events observed.
-
-### Results and verification
-I reviewed the monitoring responses and available audit records. Where a generated assessment report or integrity check formed part of the exercise, its result will be reported from the corresponding output. I will distinguish configured alert conditions from alerts that were actually triggered and observed.
+Keep default-deny network controls, restrict administrative access to approved management sources, remove temporary rules after testing, and verify the resulting policy state.
 
 ### Evidence
-I captured screenshots during this lab. The evidence references will identify the monitoring configuration, alert results, audit records, and generated report outputs where available.
 
-### Challenges and lessons learned
-The exercise demonstrated the value of combining monitoring with audit review and risk analysis. The final reflection will describe the specific findings and any gaps revealed by the available evidence.
+`NL1-L2.png` through `NL7-L2.png`.
 
-## Cross-lab reflection
+## E03 — Storage, integrity, backup, and recovery
 
-Across the four labs, I worked through connected areas of cloud operations and security. Governance and RBAC addressed who could access and manage resources. Compute and network activities focused on service operation and exposure control. Storage and recovery addressed the protection and restoration of data. Monitoring and assurance provided visibility into activity and supported risk evaluation.
+### Work performed and observed result
 
-The exercises were performed in an offline simulator and a local Linux environment. This distinction is important: the work demonstrates practical engagement with the supplied assessment tools, but it does not represent a deployment or security assessment of a live Azure tenant.
+I completed the simulated storage configuration, blob upload, integrity verification, backup creation, VM stop, and restore activities. The inventory identifies storage account `sticdfalab`, with public access disabled and HTTPS-only enabled. The uploaded object is `operations-file`; the recorded SHA-256 is:
 
-## Evidence and reporting notes
+`c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3`
 
-- I captured screenshots during the practical work; each published image will be linked to the lab activity it supports.
-- Configuration statements and test outcomes are tied to actual screenshots, command output, audit records, or generated files.
-- Failed or unexpected results are retained in the account of the work and are not rewritten as successes.
-- Simulator output is identified as local simulation evidence, while local Linux service output is identified separately.
-- Detailed values and evidence filenames are finalised after review of the original captured material.
+The backup label was `known-good`. The audit record and screenshots document the backup, VM stop, and restore sequence.
+
+### Explanation
+
+- **Public access disabled:** This reduces the risk of anonymous access to stored objects where public access is not required.
+- **HTTPS-only:** Enforcing secure transport helps protect data in transit between a client and a storage endpoint.
+- **SHA-256:** A cryptographic digest acts as a content fingerprint. Recomputing and comparing it with the recorded digest helps detect changes to the file, assuming the original digest and verification process are trusted.
+- **Backup scope:** The simulator backup snapshots local simulated inventory/state. It is not a full Azure Backup, VM disk snapshot, application-consistent database backup, or independent backup of all blob bytes. A real recovery plan must separately protect configuration, workloads, data, and monitoring definitions, with retention and restore testing.
+
+### Finding
+
+The final simulated storage posture is hardened by disabling public access and enforcing HTTPS-only. Recovery evidence should state precisely what was backed up and what was restored.
+
+### Evidence
+
+`SBR1-L3.png` through `SBR6-L3.png`.
+
+## E04 — Monitoring, audit, and assurance
+
+### Work performed and observed result
+
+I configured the `high-cpu` rule for metric `cpu_percent` with a threshold of 85. The later monitoring screenshots show four synthetic samples:
+
+| Resource | CPU sample | Evaluation |
+|---|---:|---|
+| vm-demo | 32% | Below threshold |
+| vm-demo | 86% | Alert |
+| vm-demo | 94% | Alert |
+| storage-demo | 8% | Below threshold |
+
+The two `vm-demo` samples at 86% and 94% exceeded the threshold and generated alerts. The audit evidence includes the RBAC denial, resource-group lock/unlock, VM lifecycle, NSG changes and tests, blob upload, backup creation, VM stop/restore, and monitoring rule/sample operations.
+
+### Evidence chronology and integrity
+
+The generated JSON report was created at **2026-11-29 11:34:50 UTC** and records `alerts_defined: {}`. The monitoring rule was recreated later at approximately **12:07:22 UTC**, and the sample operation occurred at **12:07:30 UTC**. The later screenshots show the two resulting alerts. The earlier JSON is retained unchanged and is not represented as containing the later monitoring configuration.
+
+### Explanation
+
+- **Threshold interpretation:** A sample alerts only when it exceeds the configured threshold. Here 86% and 94% exceed 85%; 32% and 8% do not.
+- **Synthetic metrics:** These are simulator-generated readings, not Azure Monitor telemetry from a real VM.
+- **Audit trail:** Audit records support reconstruction of who/what operation occurred and in what sequence. They are useful for investigating permission denials, configuration changes, backup/restore activity, and monitoring changes.
+- **Change control:** Record the reason, owner, scope, approval, implementation steps, expected impact, and rollback plan before a change. Afterward, verify configuration, policy, logs, alerts, and evidence. Following a restore, verify monitoring rules and other configuration that may post-date the snapshot.
+
+### Finding
+
+Monitoring and audit evidence should be included in recovery validation. A restored resource inventory alone does not prove that alerting, telemetry, and all operational controls have also been restored.
+
+### Evidence
+
+`MA1-L4.png` through `MA9-L4.png`.
+
+## Risk assessment
+
+| ID | Risk | Likelihood | Impact | Score | Recommended treatment |
+|---|---|---:|---:|---:|---|
+| R-001 | Subscription-scope Owner privilege requires strict protection | 3 | 5 | 15 | Apply least privilege and periodically review privileged assignments. |
+| R-002 | SSH is allowed from the full lab subnet rather than one management host | 2 | 4 | 8 | Restrict SSH to trusted management IPs and review NSG rules. |
+| R-003 | Resource group is currently unlocked | 3 | 3 | 9 | Apply a suitable CanNotDelete lock to protected production resource groups. |
+| R-004 | Restoring an older snapshot can remove later configuration | 3 | 4 | 12 | Back up current configuration and validate recovery scope. |
+| R-005 | Monitoring definitions may be absent after restoring older state | 3 | 3 | 9 | Include alert rules in recovery procedures and verify them after restore. |
+
+Scores are indicative likelihood × impact estimates, not measured probabilities. R-004 and R-005 are related consequences of the same snapshot-age issue and should be considered together to avoid double-counting. The SSH subnet is a private lab range; it must not be described as public internet exposure.
+
+## Cross-lab recommendations
+
+1. Apply least privilege and periodically review high-impact role assignments.
+2. Protect important resource groups with suitable locks and governance policies.
+3. Keep administrative network access narrow and remove temporary broad rules.
+4. Disable public storage access where it is not required and enforce secure transport.
+5. Back up configuration and data according to their separate recovery requirements.
+6. Test restores and verify security controls, alert rules, telemetry, and audit visibility afterward.
+7. Preserve evidence with filenames, timestamps, and hashes, while excluding credentials and secrets from public repositories.
+
+## Conclusion
+
+The four practical labs provided evidence of work with selected cloud-operations concepts: governance and RBAC, compute lifecycle, network access decisions, storage controls, integrity checking, backup and restore, monitoring thresholds, audit review, and risk assessment. All results are bounded by the supplied offline simulator and localhost Linux environment. They demonstrate practical work in that teaching environment, not deployment or operation of real Microsoft Azure services.
