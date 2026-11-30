@@ -1,110 +1,59 @@
 # CCSE-102 Azure Operations and Administration
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Cloud%20Operations-232F3E?style=for-the-badge" alt="Cloud Operations" />
-  <img src="https://img.shields.io/badge/Cloud%20Security-5C2D91?style=for-the-badge" alt="Cloud Security" />
-  <img src="https://img.shields.io/badge/Lab%20Execution-Completed-2EA44F?style=for-the-badge" alt="Lab execution completed" />
+  <img src="https://img.shields.io/badge/Cloud%20Operations-Assessment-0078D4?style=for-the-badge" alt="Cloud operations assessment" />
+  <img src="https://img.shields.io/badge/Labs-4%2F4%20Completed-2EA44F?style=for-the-badge" alt="Four labs completed" />
+  <img src="https://img.shields.io/badge/Environment-Offline%20Simulation-6B7280?style=for-the-badge" alt="Offline simulation" />
 </p>
 
 ## Overview
 
-This project records my practical work for the **CCSE-102 Azure Operations and Administration** assessment. I completed the four practical labs covering governance and access management, compute and networking, storage and recovery, and monitoring and assurance.
+I completed the four practical labs for the **CCSE-102 Azure Operations and Administration** assessment using the supplied offline Azure-style simulator and a local Linux health service. The work covers governance and RBAC, compute and network security, storage and recovery, and monitoring and assurance.
 
-The assessment environment used the supplied **offline Azure simulator** together with a local Linux health service. It was not a deployment to a live Microsoft Azure subscription. I have kept that distinction explicit throughout the project so that simulated behaviour is not presented as activity in a production Azure tenant.
+**Environment boundary:** the simulator does not create or manage resources in Microsoft Azure. Simulator outputs are identified as local simulation evidence; the health endpoint is a local Linux service. This project does not claim a live Azure deployment.
 
-The practical exercises have been completed locally and I captured screenshots during the work. The repository documentation is being organised around those activities; individual findings and evidence references will be finalised against the original screenshots and generated outputs before the report is treated as submission-ready.
+## Assessment work completed
 
-## Assessment objectives
-
-The work focused on applying and evaluating the following operational and security concepts:
-
-- Governance controls, resource organisation, and role-based access control.
-- Compute administration and network access restrictions.
-- Storage security, backup, recovery, and data integrity.
-- Monitoring, alert conditions, audit investigation, and operational assurance.
-- Evidence handling, risk analysis, and clear technical reporting.
-
-## Lab coverage
-
-| Lab | Assessment area | Work completed |
+| Lab | Area | Practical work and key result |
 |---|---|---|
-| E01 | Governance and RBAC | Completed the governance and access-control practical activities. |
-| E02 | Compute and Network | Completed the compute, network-control, and local service activities. |
-| E03 | Storage and Recovery | Completed the storage, backup, recovery, and integrity activities. |
-| E04 | Monitoring and Assurance | Completed the monitoring, audit, and assurance activities. |
+| E01 | Governance and RBAC | Created and tagged the resource group; checked role permissions; confirmed analyst write/VM-create denial; exercised resource-group lock and unlock. |
+| E02 | Compute and Network | Created and started the simulated Ubuntu VM; tested NSG allow/deny decisions; introduced and removed a broad SSH rule after policy detection; checked the localhost health service. |
+| E03 | Storage and Recovery | Configured simulated storage protections; uploaded and integrity-checked a blob; created a known-good state backup; stopped the VM and restored the simulator state. |
+| E04 | Monitoring and Assurance | Configured an 85% CPU threshold; evaluated four synthetic samples; observed alerts at 86% and 94%; reviewed audit events and documented five risks. |
 
-The detailed record for each lab is maintained in [Practical Lab Reports](documentation/assessment-map.md). Specific configuration values and test outcomes are recorded only where supported by the corresponding evidence.
+## Technical findings
 
-## Repository structure
+- The analyst write check returned `permitted: false`, and the attempted VM creation was denied.
+- The network simulator allowed TCP/22 from `192.168.56.20` within the configured `192.168.56.0/24` source range and denied `203.0.113.20`.
+- A temporary SSH allow rule from `0.0.0.0/0` was detected by policy and removed. This was a controlled lab test, not evidence of a production host exposed to the internet.
+- The local service responded healthy at `127.0.0.1:8088`; it was bound to loopback.
+- The simulated storage account was configured with public access disabled and HTTPS-only enabled. The uploaded `operations-file` SHA-256 recorded in the lab was `c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3`.
+- The later monitoring evidence shows four samples (32%, 86%, 94%, 8%) and two alerts above the 85% threshold.
 
-```text
-E1-CCSE-102-Azure-Operations-Administration/
-├── README.md
-├── .gitignore
-├── lab/
-│   └── README.md
-├── documentation/
-│   ├── assessment-map.md
-│   └── evidence-plan.md
-├── assets/
-│   └── README.md
-├── evidence/
-│   └── README.md
-├── reports/
-│   └── README.md
-└── templates/
-    ├── evidence-log.csv
-    └── risk-register.csv
-```
+## Important evidence chronology
 
-The original assessment package was retained in my local working environment. This repository contains the project documentation and the material selected for portfolio publication. Supplied assessment files are not represented as my original work.
+The generated `cloud_operations_report.json` is timestamped **2026-11-29 11:34:50 UTC** and records `alerts_defined: {}`. The monitoring rule and samples were recreated later, at approximately **12:07:22–12:07:30 UTC**, and are evidenced by `MA8-L4.png` and `MA9-L4.png`. The original JSON is retained unchanged; the later screenshots are treated as subsequent evidence, not as content already present in that JSON.
 
-## Environment
+## Repository map
 
-| Component | Role in the assessment |
-|---|---|
-| Supplied Python simulator (`azlocal.py`) | Provided the offline Azure-like administration exercises. |
-| Supplied lab guides | Defined the practical tasks and assessment requirements. |
-| Local Linux environment | Supported the local health-service practical component. |
-| `health_service.py` | Provided the service used for the local health checks. |
-| Git and GitHub | Supported version control and publication of the project record. |
+- [Lab guides and environment notes](lab/README.md)
+- [Assessment map and lab explanations](documentation/assessment-map.md)
+- [Evidence traceability and handling](documentation/evidence-plan.md)
+- [Evidence index](evidence/evidence-index.md)
+- [Individual evidence log](evidence/individual-evidence-log.md)
+- [Risk register](templates/risk-register.csv)
+- [Consolidated technical report](reports/CCSE-102_Assessment_Report.md)
+- `assets/screenshots/` — location for the original 24 lab screenshots.
+- `reports/` — location for the final PDF report and supporting report files.
+- `evidence/` — location for the original JSON report and supporting records selected for publication.
 
-The simulator represented selected Azure-style operations in a local environment. Consequently, results from the practical exercises demonstrate my work with the supplied simulator and local service, not a live Azure deployment.
+## Risk assessment
 
-## Implementation and reporting
+Five risks were recorded: privileged subscription-level Owner access (15), SSH allowed from the full lab subnet (8), an unlocked resource group (9), recovery from an older state snapshot (12), and loss of monitoring configuration during restore (9). Scores are indicative likelihood × impact estimates, not measured probabilities. The two recovery risks are related and should be considered together to avoid double-counting.
 
-I completed all four practical labs and captured screenshots during execution. I organised the project documentation by assessment area and established separate locations for screenshots, execution evidence, and the final report.
+## Publication and privacy
 
-The supporting assessment map describes the purpose of each lab, the work carried out, the verification performed, and the lessons drawn from the exercises. The evidence index records how screenshots and generated outputs relate to the practical work. Detailed configuration values, command output, timestamps, and test results are being matched to the original evidence before final publication.
-
-## Evidence and technical records
-
-- `assets/` contains the screenshots selected for publication.
-- `evidence/` contains relevant command transcripts, simulator exports, and verification output.
-- `documentation/assessment-map.md` records the four lab activities and their technical significance.
-- `documentation/evidence-plan.md` describes the evidence naming and traceability conventions used in this project.
-- `reports/` is reserved for the consolidated assessment report.
-- `templates/` contains the evidence log and risk-register formats used to organise the assessment record.
-
-Only genuine evidence from my own execution is included. Any result that cannot be matched to a screenshot, command output, audit record, or generated file remains unclaimed.
-
-## Security and publication considerations
-
-I kept the original assessment material separate from the portfolio copy and excluded local state, caches, virtual environments, and temporary files from version control. Before publication, evidence is reviewed for credentials, tokens, private identifiers, and unrelated personal information. The report also identifies the limitations of the offline simulator.
-
-## Project status
-
-| Workstream | Status |
-|---|---|
-| GitHub project structure | Prepared |
-| E01 Governance and RBAC | Practical lab completed locally |
-| E02 Compute and Network | Practical lab completed locally |
-| E03 Storage and Recovery | Practical lab completed locally |
-| E04 Monitoring and Assurance | Practical lab completed locally |
-| Screenshots | Captured locally; publication and evidence mapping in progress |
-| Execution records and risk analysis | Under evidence review |
-| Consolidated technical report | Pending final evidence review |
+This public portfolio repository contains the technical project record. I have not included my student registration number in the public documentation. Before adding screenshots or the PDF, review them for personal identifiers, credentials, tokens, and unrelated information. The full assessment copy containing student details should be retained for submission rather than published publicly.
 
 ## Author
 
