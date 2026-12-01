@@ -26,7 +26,11 @@ The denied analyst write operation demonstrates the tested least-privilege restr
 
 ### Evidence
 
-`GR1-L1.png`, `GR2-L1.png`.
+**RBAC and governance evidence**
+
+<img src="../assets/screenshots/GR1-L1.png" width="850" alt="Lab 1 governance and role assignment evidence" />
+
+<img src="../assets/screenshots/GR2-L1.png" width="850" alt="Lab 1 permission validation evidence" />
 
 ## E02 — Compute, network security, and Linux service
 
@@ -50,7 +54,21 @@ Keep default-deny network controls, restrict administrative access to approved m
 
 ### Evidence
 
-`NL1-L2.png` through `NL7-L2.png`.
+**Compute, network and Linux evidence**
+
+<img src="../assets/screenshots/NL1-L2.png" width="850" alt="Lab 2 compute and network practical evidence 1" />
+
+<img src="../assets/screenshots/NL2-L2.png" width="850" alt="Lab 2 compute and network practical evidence 2" />
+
+<img src="../assets/screenshots/NL3-L2.png" width="850" alt="Lab 2 compute and network practical evidence 3" />
+
+<img src="../assets/screenshots/NL4-L2.png" width="850" alt="Lab 2 compute and network practical evidence 4" />
+
+<img src="../assets/screenshots/NL5-L2.png" width="850" alt="Lab 2 compute and network practical evidence 5" />
+
+<img src="../assets/screenshots/NL6-L2.png" width="850" alt="Lab 2 compute and network practical evidence 6" />
+
+<img src="../assets/screenshots/NL7-L2.png" width="850" alt="Lab 2 compute and network practical evidence 7" />
 
 ## E03 — Storage, integrity, backup, and recovery
 
@@ -75,7 +93,19 @@ The final simulated storage posture is hardened by disabling public access and e
 
 ### Evidence
 
-`SBR1-L3.png` through `SBR6-L3.png`.
+**Storage and recovery evidence**
+
+<img src="../assets/screenshots/SBR1-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 1" />
+
+<img src="../assets/screenshots/SBR2-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 2" />
+
+<img src="../assets/screenshots/SBR3-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 3" />
+
+<img src="../assets/screenshots/SBR4-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 4" />
+
+<img src="../assets/screenshots/SBR5-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 5" />
+
+<img src="../assets/screenshots/SBR6-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 6" />
 
 ## E04 — Monitoring, audit, and assurance
 
@@ -109,7 +139,25 @@ Monitoring and audit evidence should be included in recovery validation. A resto
 
 ### Evidence
 
-`MA1-L4.png` through `MA9-L4.png`.
+**Monitoring and assurance evidence**
+
+<img src="../assets/screenshots/MA1-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 1" />
+
+<img src="../assets/screenshots/MA2-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 2" />
+
+<img src="../assets/screenshots/MA3-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 3" />
+
+<img src="../assets/screenshots/MA4-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 4" />
+
+<img src="../assets/screenshots/MA5-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 5" />
+
+<img src="../assets/screenshots/MA6-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 6" />
+
+<img src="../assets/screenshots/MA7-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 7" />
+
+<img src="../assets/screenshots/MA8-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 8" />
+
+<img src="../assets/screenshots/MA9-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 9" />
 
 ## Risk assessment
 
