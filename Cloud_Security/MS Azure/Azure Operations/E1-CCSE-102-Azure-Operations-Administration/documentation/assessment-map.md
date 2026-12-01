@@ -28,9 +28,9 @@ The denied analyst write operation demonstrates the tested least-privilege restr
 
 **RBAC and governance evidence**
 
-<img src="../assets/screenshots/GR1-L1.png" width="850" alt="Lab 1 governance and role assignment evidence" />
+[![Lab 1 governance and role assignment evidence](../assets/screenshots/GR1-L1.png)](../assets/screenshots/GR1-L1.png)
 
-<img src="../assets/screenshots/GR2-L1.png" width="850" alt="Lab 1 permission validation evidence" />
+[![Lab 1 permission validation evidence](../assets/screenshots/GR2-L1.png)](../assets/screenshots/GR2-L1.png)
 
 ## E02 — Compute, network security, and Linux service
 
@@ -56,19 +56,19 @@ Keep default-deny network controls, restrict administrative access to approved m
 
 **Compute, network and Linux evidence**
 
-<img src="../assets/screenshots/NL1-L2.png" width="850" alt="Lab 2 compute and network practical evidence 1" />
+[![Lab 2 compute and network practical evidence 1](../assets/screenshots/NL1-L2.png)](../assets/screenshots/NL1-L2.png)
 
-<img src="../assets/screenshots/NL2-L2.png" width="850" alt="Lab 2 compute and network practical evidence 2" />
+[![Lab 2 compute and network practical evidence 2](../assets/screenshots/NL2-L2.png)](../assets/screenshots/NL2-L2.png)
 
-<img src="../assets/screenshots/NL3-L2.png" width="850" alt="Lab 2 compute and network practical evidence 3" />
+[![Lab 2 compute and network practical evidence 3](../assets/screenshots/NL3-L2.png)](../assets/screenshots/NL3-L2.png)
 
-<img src="../assets/screenshots/NL4-L2.png" width="850" alt="Lab 2 compute and network practical evidence 4" />
+[![Lab 2 compute and network practical evidence 4](../assets/screenshots/NL4-L2.png)](../assets/screenshots/NL4-L2.png)
 
-<img src="../assets/screenshots/NL5-L2.png" width="850" alt="Lab 2 compute and network practical evidence 5" />
+[![Lab 2 compute and network practical evidence 5](../assets/screenshots/NL5-L2.png)](../assets/screenshots/NL5-L2.png)
 
-<img src="../assets/screenshots/NL6-L2.png" width="850" alt="Lab 2 compute and network practical evidence 6" />
+[![Lab 2 compute and network practical evidence 6](../assets/screenshots/NL6-L2.png)](../assets/screenshots/NL6-L2.png)
 
-<img src="../assets/screenshots/NL7-L2.png" width="850" alt="Lab 2 compute and network practical evidence 7" />
+[![Lab 2 compute and network practical evidence 7](../assets/screenshots/NL7-L2.png)](../assets/screenshots/NL7-L2.png)
 
 ## E03 — Storage, integrity, backup, and recovery
 
@@ -95,17 +95,17 @@ The final simulated storage posture is hardened by disabling public access and e
 
 **Storage and recovery evidence**
 
-<img src="../assets/screenshots/SBR1-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 1" />
+[![Lab 3 storage and recovery practical evidence 1](../assets/screenshots/SBR1-L3.png)](../assets/screenshots/SBR1-L3.png)
 
-<img src="../assets/screenshots/SBR2-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 2" />
+[![Lab 3 storage and recovery practical evidence 2](../assets/screenshots/SBR2-L3.png)](../assets/screenshots/SBR2-L3.png)
 
-<img src="../assets/screenshots/SBR3-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 3" />
+[![Lab 3 storage and recovery practical evidence 3](../assets/screenshots/SBR3-L3.png)](../assets/screenshots/SBR3-L3.png)
 
-<img src="../assets/screenshots/SBR4-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 4" />
+[![Lab 3 storage and recovery practical evidence 4](../assets/screenshots/SBR4-L3.png)](../assets/screenshots/SBR4-L3.png)
 
-<img src="../assets/screenshots/SBR5-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 5" />
+[![Lab 3 storage and recovery practical evidence 5](../assets/screenshots/SBR5-L3.png)](../assets/screenshots/SBR5-L3.png)
 
-<img src="../assets/screenshots/SBR6-L3.png" width="850" alt="Lab 3 storage and recovery practical evidence 6" />
+[![Lab 3 storage and recovery practical evidence 6](../assets/screenshots/SBR6-L3.png)](../assets/screenshots/SBR6-L3.png)
 
 ## E04 — Monitoring, audit, and assurance
 
@@ -141,23 +141,23 @@ Monitoring and audit evidence should be included in recovery validation. A resto
 
 **Monitoring and assurance evidence**
 
-<img src="../assets/screenshots/MA1-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 1" />
+[![Lab 4 monitoring and audit practical evidence 1](../assets/screenshots/MA1-L4.png)](../assets/screenshots/MA1-L4.png)
 
-<img src="../assets/screenshots/MA2-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 2" />
+[![Lab 4 monitoring and audit practical evidence 2](../assets/screenshots/MA2-L4.png)](../assets/screenshots/MA2-L4.png)
 
-<img src="../assets/screenshots/MA3-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 3" />
+[![Lab 4 monitoring and audit practical evidence 3](../assets/screenshots/MA3-L4.png)](../assets/screenshots/MA3-L4.png)
 
-<img src="../assets/screenshots/MA4-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 4" />
+[![Lab 4 monitoring and audit practical evidence 4](../assets/screenshots/MA4-L4.png)](../assets/screenshots/MA4-L4.png)
 
-<img src="../assets/screenshots/MA5-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 5" />
+[![Lab 4 monitoring and audit practical evidence 5](../assets/screenshots/MA5-L4.png)](../assets/screenshots/MA5-L4.png)
 
-<img src="../assets/screenshots/MA6-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 6" />
+[![Lab 4 monitoring and audit practical evidence 6](../assets/screenshots/MA6-L4.png)](../assets/screenshots/MA6-L4.png)
 
-<img src="../assets/screenshots/MA7-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 7" />
+[![Lab 4 monitoring and audit practical evidence 7](../assets/screenshots/MA7-L4.png)](../assets/screenshots/MA7-L4.png)
 
-<img src="../assets/screenshots/MA8-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 8" />
+[![Lab 4 monitoring and audit practical evidence 8](../assets/screenshots/MA8-L4.png)](../assets/screenshots/MA8-L4.png)
 
-<img src="../assets/screenshots/MA9-L4.png" width="850" alt="Lab 4 monitoring and audit practical evidence 9" />
+[![Lab 4 monitoring and audit practical evidence 9](../assets/screenshots/MA9-L4.png)](../assets/screenshots/MA9-L4.png)
 
 ## Risk assessment
 
