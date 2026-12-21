@@ -7,7 +7,18 @@ My cloud portfolio is organised by provider so that foundational learning and de
 - [AWS Cloud](./AWS%20Cloud/README.md)
 - [Microsoft Azure](./MS%20Azure/README.md)
 
-AWS remains my primary cloud platform. Azure projects provide complementary experience with Microsoft cloud identity, governance, networking, storage, compute, monitoring, and operations.
+AWS is my primary cloud platform, with Azure providing complementary experience in cloud identity, governance, networking, storage, compute, monitoring, and operations.
+
+## Current learning progress
+
+| Learning track | Status |
+|---|---|
+| AWS Cloud Foundation | Completed |
+| AWS Security Foundation | Completed |
+| AWS Solutions Architect | Currently studying and preparing |
+| ICDFA Certified Cloud Security Engineer (CCSE) | In progress |
+
+These are learning milestones, not claims of holding AWS professional certifications.
 
 ## Portfolio approach
 
