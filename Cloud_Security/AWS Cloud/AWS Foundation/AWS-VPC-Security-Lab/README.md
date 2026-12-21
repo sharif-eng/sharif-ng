@@ -1,10 +1,17 @@
 # AWS VPC Security Lab
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ICDFA-CCSE%20Programme-5C2D91?style=for-the-badge" alt="ICDFA programme" />
+  <img src="https://img.shields.io/badge/AWS-VPC%20Networking-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS VPC networking" />
+  <img src="https://img.shields.io/badge/Focus-Network%20Security-D73A4A?style=for-the-badge" alt="Network security" />
+  <img src="https://img.shields.io/badge/Status-Lab%20Documentation-E3B341?style=for-the-badge" alt="Lab documentation" />
+</p>
+
 ## Project overview
 
 This lab explores how AWS networking components work together to create a controlled network environment. It covers VPC addressing, subnetting, route tables, an Internet Gateway, security groups, and connectivity review.
 
-The project is part of my practical cloud learning and provides a foundation for the network-security decisions used in the architecture design work.
+The project is part of my AWS practical work within the ICDFA Cloud Security Engineering programme and provides a foundation for the network-security decisions used in the architecture design work.
 
 ## Objectives
 
