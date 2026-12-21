@@ -1,24 +1,29 @@
 # AWS Cloud Projects
 
-AWS is my primary cloud platform. This portfolio separates foundational networking, practical security work, and architecture design so that the scope and status of each project are clear.
+<p align="center">
+  <img src="https://img.shields.io/badge/ICDFA-Cloud%20Security%20Engineering-5C2D91?style=for-the-badge" alt="ICDFA programme" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Track-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS cloud track" />
+  <img src="https://img.shields.io/badge/Architecture-In%20Progress-E3B341?style=for-the-badge" alt="Architecture in progress" />
+</p>
 
-## Learning progress
+AWS is one of the two vendor tracks in my ICDFA Cloud Security Engineering programme. I have completed the AWS Foundation and Security learning stages and am currently working through the Architecture stage.
 
-- **AWS Cloud Foundation:** Completed.
-- **AWS Security Foundation:** Completed.
-- **AWS Solutions Architect:** Currently studying and preparing.
-- **ICDFA Certified Cloud Security Engineer (CCSE):** In progress.
+## AWS learning progress
 
-These are learning milestones and study tracks, not claims of holding AWS professional certifications.
+| Stage | Progress |
+|---|---|
+| Foundation | Completed |
+| Security | Completed |
+| Architecture | Currently studying |
 
-## Project areas
+These are programme learning stages, not claims of holding AWS professional certifications.
 
-- [AWS Foundation](./AWS%20Foundation/README.md) — foundational AWS infrastructure and networking.
-- [AWS Security Projects](./AWS%20Security/README.md) — practical storage and network security work.
-- [Solutions Architecture](./Solutions%20Architecture/AWS-Secure-Web-Application-Architecture/README.md) — a proposed secure web application architecture with documented design decisions, security rationale, alternatives, and validation plan. Design in progress.
+## Projects
 
-## Architecture approach
+- [AWS Foundation](./AWS%20Foundation/README.md) — core AWS infrastructure and networking, including the VPC lab.
+- [AWS Security Projects](./AWS%20Security/README.md) — practical work on S3 storage security and network controls.
+- [AWS Secure Web Application Architecture](./Solutions%20Architecture/AWS-Secure-Web-Application-Architecture/README.md) — a proposed architecture with documented design choices, security rationale, alternatives, and a validation plan. I will develop this further as I progress through the Architecture stage.
 
-Architecture work is being developed against the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html), with attention to operational excellence, security, reliability, performance efficiency, cost optimisation, and sustainability.
+## How I approach the projects
 
-Project status is stated explicitly. Proposed designs are not presented as deployed systems, and lab work is not presented as production architecture experience.
+I document the configuration or design, explain why I chose it, identify the security implications, and record how I would validate it. A lab, a proposed design, and a deployed workload are described separately so the project status stays clear.
