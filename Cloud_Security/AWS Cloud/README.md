@@ -1,23 +1,24 @@
 # AWS Cloud Projects
 
-AWS is my primary cloud platform. Projects are organised by learning track so foundational infrastructure work, security practice, and architecture preparation are clearly separated.
+AWS is my primary cloud platform. This portfolio separates foundational networking, practical security work, and architecture design so that the scope and status of each project are clear.
 
 ## Learning progress
 
 - **AWS Cloud Foundation:** Completed.
 - **AWS Security Foundation:** Completed.
-- **AWS Solutions Architect:** Currently studying and preparing for the next stage.
+- **AWS Solutions Architect:** Currently studying and preparing.
+- **ICDFA Certified Cloud Security Engineer (CCSE):** In progress.
 
-These are completed learning tracks and current preparation, not AWS certification claims.
+These are learning milestones and study tracks, not claims of holding AWS professional certifications.
 
-## Project tracks
+## Project areas
 
-- [AWS Foundation](./AWS%20Foundation/README.md) — foundational AWS infrastructure and networking work.
-- **AWS Security Foundation** — completed learning track; practical security projects will be added as they are documented.
-- **Solutions Architect Preparation** — current study focused on designing and evaluating AWS workloads.
+- [AWS Foundation](./AWS%20Foundation/README.md) — foundational AWS infrastructure and networking.
+- [AWS Security Projects](./AWS%20Security/README.md) — practical storage and network security work.
+- [Solutions Architecture](./Solutions%20Architecture/AWS-Secure-Web-Application-Architecture/README.md) — a proposed secure web application architecture with documented design decisions, security rationale, alternatives, and validation plan. Design in progress.
 
-## Architecture review approach
+## Architecture approach
 
-As I progress through architecture preparation, I am building familiarity with the AWS Well-Architected Framework and its six pillars: operational excellence, security, reliability, performance efficiency, cost optimisation, and sustainability. The aim is to apply these principles to documented lab architectures and record findings and improvements.
+Architecture work is being developed against the [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html), with attention to operational excellence, security, reliability, performance efficiency, cost optimisation, and sustainability.
 
-Reference: [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html).
+Project status is stated explicitly. Proposed designs are not presented as deployed systems, and lab work is not presented as production architecture experience.
