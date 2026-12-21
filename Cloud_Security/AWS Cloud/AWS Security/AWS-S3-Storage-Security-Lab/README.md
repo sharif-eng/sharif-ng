@@ -1,8 +1,15 @@
 # AWS S3 Storage Security Lab
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ICDFA-CCSE%20Programme-5C2D91?style=for-the-badge" alt="ICDFA programme" />
+  <img src="https://img.shields.io/badge/AWS-S3%20Storage-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS S3 storage" />
+  <img src="https://img.shields.io/badge/Focus-Cloud%20Security-2EA44F?style=for-the-badge" alt="Cloud security" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-E3B341?style=for-the-badge" alt="In progress" />
+</p>
+
 ## Project overview
 
-This project documents practical work with Amazon S3 and examines how storage configuration affects confidentiality, integrity, and availability. It is part of my ICDFA Certified Cloud Security Engineer (CCSE) learning and hands-on practice.
+This project documents practical work with Amazon S3 and examines how storage configuration affects confidentiality, integrity, and availability. It is part of the AWS security work I am doing within the ICDFA Cloud Security Engineering programme.
 
 The lab builds on configuring an S3 static website and reviewing bucket access policies. It distinguishes a learning configuration that exposes website content publicly from a more secure production design.
 
