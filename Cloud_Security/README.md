@@ -1,25 +1,37 @@
-# Cloud Security
+# Cloud Security Portfolio
 
-My cloud portfolio is organised by provider so that foundational learning and dedicated security engineering work remain easy to distinguish.
+<p align="center">
+  <img src="https://img.shields.io/badge/ICDFA-Cloud%20Security%20Engineering-5C2D91?style=for-the-badge" alt="ICDFA Cloud Security Engineering" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Track-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS track" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-Cloud%20Track-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure track" />
+</p>
 
-## Providers
+## About the programme
 
-- [AWS Cloud](./AWS%20Cloud/README.md)
-- [Microsoft Azure](./MS%20Azure/README.md)
+I am studying **Cloud Security Engineering with ICDFA**. The programme covers two cloud platforms: **Amazon Web Services (AWS)** and **Microsoft Azure**. They are two vendor tracks within the same ICDFA learning programme, not separate institutions or unrelated courses.
 
-AWS is my primary cloud platform, with Azure providing complementary experience in cloud identity, governance, networking, storage, compute, monitoring, and operations.
+This repository brings together the practical labs, assessments, security exercises, and architecture work I complete as I progress through the programme.
 
 ## Current learning progress
 
-| Learning track | Status |
-|---|---|
-| AWS Cloud Foundation | Completed |
-| AWS Security Foundation | Completed |
-| AWS Solutions Architect | Currently studying and preparing |
-| ICDFA Certified Cloud Security Engineer (CCSE) | In progress |
+| Platform | Area | Progress |
+|---|---|---|
+| AWS | Foundation | Completed |
+| AWS | Security | Completed |
+| AWS | Architecture | Currently studying |
+| Azure | Foundation | Practical portfolio documented |
+| Azure | Operations, monitoring and assurance | Practical assessment documented |
 
-These are learning milestones, not claims of holding AWS professional certifications.
+The AWS architecture track is ongoing. Azure work includes foundational activities and a practical operations assessment covering governance and RBAC, compute and networking, storage and recovery, and monitoring and assurance. Individual project pages explain whether work was completed in live Azure or in a simulator.
 
-## Portfolio approach
+## Project areas
 
-Each project documents its objective, environment, implementation, security considerations, validation, evidence, limitations, and lessons learned where applicable.
+- [AWS projects](./AWS%20Cloud/README.md) — foundation and networking, security labs, and the architecture design currently being developed.
+- [Microsoft Azure projects](./MS%20Azure/README.md) — Azure foundation activities and operations/administration work.
+
+## How I document the work
+
+I try to explain what I configured, why I chose a particular setting, what security concern it addresses, and how I checked the result. Where a project is still a design or a simulator exercise, I say so. I do not describe a proposed control as implemented or a simulated result as a live cloud deployment.
+
+**Focus:** Cybersecurity and Cloud Security Engineering  
+**Programme:** ICDFA Cloud Security Engineering
