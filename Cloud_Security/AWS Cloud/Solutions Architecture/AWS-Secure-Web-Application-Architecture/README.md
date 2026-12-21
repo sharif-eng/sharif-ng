@@ -1,6 +1,13 @@
 # AWS Secure Web Application Architecture
 
-<sub>ICDFA CCSE learning project | Architecture design | Work in progress</sub>
+<p align="center">
+  <img src="https://img.shields.io/badge/ICDFA-CCSE%20Programme-5C2D91?style=for-the-badge" alt="ICDFA programme" />
+  <img src="https://img.shields.io/badge/AWS-Solutions%20Architecture-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS solutions architecture" />
+  <img src="https://img.shields.io/badge/Focus-Secure%20Design-2EA44F?style=for-the-badge" alt="Secure design" />
+  <img src="https://img.shields.io/badge/Status-Design%20in%20Progress-E3B341?style=for-the-badge" alt="Design in progress" />
+</p>
+
+<sub>ICDFA Cloud Security Engineering | AWS Architecture stage</sub>
 
 ## 1. Executive summary
 
